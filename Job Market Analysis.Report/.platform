@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Job Market Analysis"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "031213c6-4887-4d20-ac54-f4e5814b88df"
+  }
+}
