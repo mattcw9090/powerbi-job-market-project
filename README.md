@@ -95,7 +95,7 @@ From the dataset behind the report, using the same eight data job titles as the 
 
 1. Install Power BI Desktop (a recent version that opens PBIP projects). Power BI Desktop runs on Windows; I built this on a Mac using a Windows virtual machine (Parallels).
 2. Clone this repo and open `Job Market Analysis.pbip`. The report opens with the last refreshed data, so you can explore it straight away.
-3. The raw data (`job_postings.csv`, about 6 MB) is included in this repo under `Data/`. Both queries (`Job Postings` and `Job Skills`) load it from an absolute path on my machine (`C:MacHomeDocumentsJob Market Projectjob_postings.csv`, my Mac's Documents folder as seen from Parallels), so refresh will fail until you point them at your local copy.
+3. The raw data (`job_postings.csv`, about 6 MB) is included in this repo under `Data/`. Both queries (`Job Postings` and `Job Skills`) load it from an absolute path on my machine (`C:\Mac\Home\Documents\Job Market Project\job_postings.csv`, my Mac's Documents folder as seen from Parallels), so refresh will fail until you point them at your local copy.
 4. In Power BI Desktop, go to **Home → Transform data → Data source settings**.
 5. Under **Data sources in current file**, select the source for `job_postings.csv` and choose **Change Source**. There is only one source listed, because both tables use the same file, so this updates both queries at once.
 6. Browse to `Data/job_postings.csv` in your cloned repo, select it, and confirm. Leave the other CSV options as they are (comma delimiter, UTF-8).
